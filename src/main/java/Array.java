@@ -46,6 +46,7 @@ public class Array {
 		a.add("Mitch");
 		a.add("Hulk"); 
 		a.add("Starc");
+		a.add("Mehela");
 		for(int i=0; i<a.size();i++)
 		{
 			System.out.println(a.get(i));
