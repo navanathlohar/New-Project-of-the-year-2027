@@ -13,6 +13,7 @@ public class Array {
 		arr[4]=61;
 		arr[5]=69;
 		
+		
 	//	int[] arr2= {34,45,55,99,77,33,22};
 		
 		for (int i=0; i<arr.length;i++)
@@ -43,6 +44,7 @@ public class Array {
 		a.add("Sam");
 		a.add("smith");
 		a.add("Mitch");
+		a.add("Hulk");
 		for(int i=0; i<a.size();i++)
 		{
 			System.out.println(a.get(i));
